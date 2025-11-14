@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <!-- Lista de produtos -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+           >
+            <TextView
+                android:id="@+id/titulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Produtos em oferta"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="16dp"
+                />
+            <!-- Imagem -->
+            <ImageView
+                android:layout_marginTop="30dp"
+                android:src="@mipmap/ic_launcher"
+                android:id="@+id/imagem1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_below="@id/titulo"
+               />
+
+            <!-- Segundo texto abaixo do primeiro -->
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tenis esportivo2"
+                android:textSize="14sp"
+                android:layout_alignTop="@id/imagem1"
+                android:layout_below="@id/titulo"
+                android:layout_toEndOf="@id/imagem1"
+                android:layout_marginStart="16dp"
+               />
+        </RelativeLayout>
+
+
+
+
+
+    </LinearLayout>
+</ScrollView>
